@@ -1,12 +1,29 @@
 :root{
     /*paleta de colores */
-    --color-azul-petroleo: #142D36; /*texto, bordes*/
-    --color-verde-turquesa: #269C91; /*botones */
-    --color-marfil: #F5F3EE;/*fondo general*/
+    --color-azul-petroleo: #142D36; 
+    --color-verde-turquesa: #269C91; 
+    --color-marfil: #F5F3EE;
     --color-gris-grafito: #293238;
     --color-ambar: #E9B44C;
     --color-blanco: #fff;
 
     /*Fuentes de texto*/
-    --fuente-texto: "Monserrat", sans-serif
+    --fuente-texto: "Montserrat", sans-serif
+}
+
+header{
+    background-color: var(--color-azul-petroleo);
+    color: #269C91;
+}
+
+.navbar-brand img{
+    width: 60px;
+    height: auto;
+}
+
+@media (min-width: 768px){
+    .navbar-brand img{
+        width: 80px;
+        height:auto;
+    }
 }
