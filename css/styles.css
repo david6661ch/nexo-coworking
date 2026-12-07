@@ -8,12 +8,22 @@
     --color-blanco: #fff;
 
     /*Fuentes de texto*/
-    --fuente-texto: "Montserrat", sans-serif
+    --fuente-texto: "Montserrat", sans-serif;
+
+
+    /*Tamaños de fuente*/
+    --titulo-h1: 2rem;
+    --titulo-h2: 1.5rem;
+    --subtitulos-h3: 1.25rem;
+    --enlaces-a: 0.88rem;
+    --elementos-destacados: 1.75rem
 }
 
+*, *::before, *::after {
+    box-sizing: border-box;
+}
 header{
     background-color: var(--color-azul-petroleo);
-    color: #269C91;
 }
 
 .navbar-brand img{
@@ -21,9 +31,20 @@ header{
     height: auto;
 }
 
+#menuPrincipal .nav-link{
+    font-weight: var(--enlaces-a);
+    color: var(--color-marfil)
+}
+
 @media (min-width: 768px){
+    :root{
+        --titulo-h1: 2rem;
+        --titulo-h2: 1.5rem;
+        --subtitulos-h3: 1.25rem;
+        --enlaces-a: 0.88rem;
+        --elementos-destacados: 1.75rem
+    }
     .navbar-brand img{
         width: 80px;
-        height:auto;
     }
 }
